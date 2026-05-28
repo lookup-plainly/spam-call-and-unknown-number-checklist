@@ -1,0 +1,44 @@
+{
+  "website": [
+    {
+      "url": "https://www.lookupplainly.com/phone-number-lookup",
+      "anchor": "Lookup Plainly phone lookup guides",
+      "path": "/phone-number-lookup"
+    },
+    {
+      "url": "https://www.lookupplainly.com/reverse-phone-lookup",
+      "anchor": "reverse phone lookup guide on Lookup Plainly",
+      "path": "/reverse-phone-lookup"
+    },
+    {
+      "url": "https://www.lookupplainly.com/who-called-me",
+      "anchor": "who called me guide on Lookup Plainly",
+      "path": "/who-called-me"
+    },
+    {
+      "url": "https://www.lookupplainly.com/spam-call-lookup",
+      "anchor": "spam call lookup guide on Lookup Plainly",
+      "path": "/spam-call-lookup"
+    }
+  ],
+  "github": [
+    {
+      "url": "https://github.com/lookup-plainly/lookup-plainly-resources",
+      "anchor": "central hub"
+    },
+    {
+      "url": "https://github.com/lookup-plainly/phone-lookup-safety-map",
+      "anchor": "phone-lookup-safety-map"
+    }
+  ],
+  "official": [
+    {
+      "label": "FTC — Phone scams",
+      "url": "https://consumer.ftc.gov/articles/phone-scams"
+    },
+    {
+      "label": "FCC — Unwanted calls",
+      "url": "https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts"
+    }
+  ]
+}
